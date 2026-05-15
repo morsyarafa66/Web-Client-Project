@@ -1,0 +1,53 @@
+.favorites-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.favorite-card {
+    background: var(--light);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    position: relative;
+}
+
+.favorite-card:hover {
+    transform: translateY(-5px);
+}
+
+.remove-favorite {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(255,255,255,0.9);
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: var(--danger);
+    transition: var(--transition);
+}
+
+.favorite-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.favorite-info {
+    padding: 1.5rem;
+}
+
+.empty-favorites {
+    text-align: center;
+    padding: 4rem;
+}
+
+.empty-favorites i {
+    font-size: 4rem;
+    color: var(--gray);
+    margin-bottom: 1rem;
+}

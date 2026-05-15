@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Bella Restaurant</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="home.html" class="logo">Bella<span>Restaurant</span></a>
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="home.html" class="active">Home</a>
+                <a href="menu.html">Menu</a>
+                <div class="cart-wrapper">
+                    <a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a>
+                    <span class="cart-counter">0</span>
+                </div>
+                <a href="favorites.html"><i class="fas fa-heart"></i> Favorites</a>
+                <a href="orders.html">Orders</a>
+                <a href="profile.html">Profile</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Login</a>
+                <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section with Slider -->
+        <section class="hero">
+            <div class="hero-slider">
+                <div class="slide active" style="background-image: url('https://images.pexels.com/photos/260922/pexels-photo-260922.jpeg?w=1920&h=1080&fit=crop');">
+                    <div class="hero-content">
+                        <h1>Welcome to <span>Bella Restaurant</span></h1>
+                        <p>Experience the finest dining with our exquisite menu crafted by world-class chefs</p>
+                        <a href="menu.html" class="btn btn-primary">Explore Menu →</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?w=1920&h=1080&fit=crop');">
+                    <div class="hero-content">
+                        <h1>Fresh <span>Ingredients</span></h1>
+                        <p>Locally sourced, organic ingredients daily for the best taste</p>
+                        <a href="menu.html" class="btn btn-primary">Order Now →</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?w=1920&h=1080&fit=crop');">
+                    <div class="hero-content">
+                        <h1>Fast <span>Delivery</span></h1>
+                        <p>Get your favorite meals delivered to your doorstep in 30 minutes</p>
+                        <a href="menu.html" class="btn btn-primary">Browse Menu →</a>
+                    </div>
+                </div>
+            </div>
+            <button class="slider-btn prev" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn next" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+            <div class="slider-dots" id="sliderDots"></div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>We use only the freshest, locally-sourced ingredients in all our dishes.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chef-hat"></i>
+                    </div>
+                    <h3>Expert Chefs</h3>
+                    <p>Our award-winning chefs bring years of experience to every plate.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>30-minute delivery guarantee or your next meal is free.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Quality Guarantee</h3>
+                    <p>100% satisfaction guaranteed on every order.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offers Section -->
+        <section class="offers container">
+            <h2 class="section-title">Special Offers</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-badge">-20%</div>
+                    <i class="fas fa-pizza-slice"></i>
+                    <h3>Pizza Night</h3>
+                    <p>Every Tuesday</p>
+                    <span>Buy 1 Get 1 Free</span>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">-15%</div>
+                    <i class="fas fa-mug-hot"></i>
+                    <h3>Breakfast Deal</h3>
+                    <p>8AM - 11AM</p>
+                    <span>Free Coffee</span>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">-25%</div>
+                    <i class="fas fa-fish"></i>
+                    <h3>Seafood Friday</h3>
+                    <p>Every Friday</p>
+                    <span>Special Discount</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Today's Specials -->
+        <section class="specials container">
+            <h2 class="section-title">Today's Specials</h2>
+            <div class="specials-grid" id="specials-grid"></div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left"></i>
+                        <p>Amazing food! The best restaurant in town. Highly recommend the grilled salmon.</p>
+                        <div class="customer">
+                            <i class="fas fa-user-circle"></i>
+                            <h4>John Doe</h4>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left"></i>
+                        <p>Fast delivery and delicious food. The pasta carbonara is my favorite!</p>
+                        <div class="customer">
+                            <i class="fas fa-user-circle"></i>
+                            <h4>Jane Smith</h4>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left"></i>
+                        <p>Great atmosphere and friendly staff. Will definitely come back!</p>
+                        <div class="customer">
+                            <i class="fas fa-user-circle"></i>
+                            <h4>Mike Johnson</h4>
+                            <div class="stars">★★★★☆</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h3>Subscribe to Our Newsletter</h3>
+                    <p>Get exclusive offers and updates directly to your inbox</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>
